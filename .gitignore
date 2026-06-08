@@ -1,0 +1,31 @@
+# Codex conversation payloads contain private conversation data.
+payload/
+backups/
+logs/
+snapshots/
+direct-source/
+target-backup-*/
+
+# Local generated files
+*.log
+*.bak
+*.tmp
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PowerShell/editor noise
+*.ps1xml
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
